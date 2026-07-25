@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presto VPN — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "IBM Plex Sans Arabic", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65; margin: 0; color: #1f2530; background: #f6f7f9;
+  }
+  main { max-width: 820px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom: 3px solid #ff4e02; padding-bottom: 18px; margin-bottom: 26px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  h1 { font-size: 1.9rem; margin: 0 0 6px; }
+  h2 { font-size: 1.25rem; margin: 34px 0 10px; color: #ff4e02; }
+  h3 { font-size: 1.02rem; margin: 20px 0 6px; }
+  .muted { color: #68798f; font-size: .92rem; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 5px 0; }
+  code { background: rgba(120,130,150,.14); padding: 1px 6px; border-radius: 5px; font-size: .9em; }
+  .callout { background: rgba(255,78,2,.08); border: 1px solid rgba(255,78,2,.3); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .95rem; }
+  th, td { text-align: start; border: 1px solid rgba(120,130,150,.3); padding: 8px 10px; vertical-align: top; }
+  th { background: rgba(120,130,150,.12); }
+  a { color: #ff4e02; }
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid rgba(120,130,150,.3); }
+  .lang-switch { display: flex; gap: 6px; flex-shrink: 0; }
+  .lang-switch button {
+    font-family: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+    border: 1px solid rgba(255,78,2,.4); background: transparent; color: #ff4e02;
+    border-radius: 999px; padding: 6px 14px;
+  }
+  .lang-switch button.active { background: #ff4e02; color: #fff; }
+  [dir="rtl"] table { text-align: right; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e9ee; background: #14181f; }
+    th { background: rgba(255,255,255,.06); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1 id="h-title">Presto VPN — Privacy Policy</h1>
+      <p class="muted" id="h-updated">Last updated: <strong>25 July 2026</strong></p>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-ar" onclick="setLang('ar')">العربية</button>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════ ENGLISH ══════════════════════════════ -->
+  <div id="lang-en" class="lang-block">
+
+  <p>
+    Presto VPN ("the App") is an <strong>enterprise VPN client</strong> provided by
+    <strong>PRESTOAPP FOR COMPUTER SYSTEMS &amp; COMMUNICATION EQUIPMENT SOFTWARE DESIGN CO.</strong> ("Presto", "we", "us") to give employees secure access to
+    company systems over an encrypted tunnel to our corporate FortiGate SSL‑VPN gateway. This policy
+    explains exactly what the App does and does not do with your information. It applies to the
+    Presto VPN Android application only.
+  </p>
+
+  <div class="callout">
+    <strong>In short:</strong> Presto VPN does <strong>not</strong> log, inspect, store, or sell your
+    browsing activity or network traffic. It never runs ads and contains no third‑party advertising
+    or analytics SDKs. The limited data it does hold (session times, data volume, your name/employee
+    ID, and the encrypted VPN session token) stays <strong>on your device, encrypted</strong>, and is
+    used only to connect the VPN and to produce your own usage reports.
+  </div>
+
+  <h2>1. Who this is for</h2>
+  <p>
+    Presto VPN is an internal tool intended for authorized Presto employees and contractors. It is
+    not directed to children and is not intended for anyone under 16. We do not knowingly collect
+    information from children.
+  </p>
+
+  <h2>2. What we do NOT do</h2>
+  <ul>
+    <li><strong>No traffic logging.</strong> We do not record, inspect, or retain the contents of the
+      network traffic that passes through the VPN — no browsing history, no visited domains, no DNS
+      query logs, no packet capture.</li>
+    <li><strong>No sale of data.</strong> We never sell, rent, or trade your personal information or
+      usage data to anyone, for any purpose.</li>
+    <li><strong>No advertising / no tracking SDKs.</strong> The App contains no ad networks and no
+      third‑party analytics or tracking libraries. It does not build advertising profiles.</li>
+    <li><strong>No background collection of location, contacts, photos, or device identifiers</strong>
+      for advertising or profiling.</li>
+  </ul>
+
+  <h2>3. Information the App handles</h2>
+  <p>All of the following is stored <strong>locally on your device</strong> unless stated otherwise.</p>
+  <table>
+    <thead>
+      <tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>VPN session token (FortiGate <code>SVPNCOOKIE</code>)</td>
+        <td>To establish and maintain the encrypted VPN tunnel after you sign in.</td>
+        <td>On device only, encrypted with the Android Keystore (AES‑256‑GCM). Presented only to your
+          company's VPN gateway. Never sent to any Presto analytics or third‑party server.</td>
+      </tr>
+      <tr>
+        <td>Connection metadata — session start/end times, connection duration, reconnect counts, and
+          the volume of data transferred (bytes up/down)</td>
+        <td>Solely to generate <strong>internal employee productivity / usage reports</strong> for you
+          and your employer. This is aggregate volume and timing only — <em>not</em> the content or
+          destination of any traffic.</td>
+        <td>On device, in a database encrypted with SQLCipher. Retained for the period you choose in
+          Settings (30 days to 2 years) and then deleted automatically.</td>
+      </tr>
+      <tr>
+        <td>Employee name and employee ID</td>
+        <td>Optional labels you enter yourself, used only to title the usage reports you export.</td>
+        <td>On device, in encrypted app storage.</td>
+      </tr>
+      <tr>
+        <td>Google / SAML sign‑in session (during SSO)</td>
+        <td>To authenticate you to the VPN gateway through your organization's single sign‑on.</td>
+        <td>Handled inside the system WebView and your identity provider (Google). We do not receive or
+          store your password. Only the resulting VPN session token is kept, as described above.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. How your connection is secured</h2>
+  <ul>
+    <li>All VPN traffic is carried over <strong>TLS</strong> between the App and your company's
+      FortiGate gateway, with the server's certificate pinned to prevent interception.</li>
+    <li>Credentials and the session token are stored using the hardware‑backed <strong>Android
+      Keystore</strong>; the local reporting database is encrypted at rest with SQLCipher.</li>
+    <li>The App does not disable, downgrade, or bypass any other security control on your device.</li>
+  </ul>
+
+  <h2>5. Use of the Android VpnService (Google Play VPN policy)</h2>
+  <p>
+    Presto VPN uses Android's <code>VpnService</code> API as its <strong>core functionality</strong>:
+    to create a device‑level encrypted tunnel to the company gateway. In line with Google Play's VPN
+    policy:
+  </p>
+  <ul>
+    <li>The VPN is used only to secure the user's own connection to company resources.</li>
+    <li>We do not use the VPN to collect personal or sensitive data without disclosure, to redirect or
+      manipulate traffic for advertising, or for any purpose unrelated to the VPN.</li>
+    <li>The tunnel is established only when you tap Connect (or enable auto‑connect), and it is fully
+      torn down when you disconnect.</li>
+  </ul>
+
+  <h2>6. Data sharing</h2>
+  <p>
+    We do not share your information with third parties. The only network destinations the App
+    contacts are (a) your company's VPN gateway and (b) your organization's single sign‑on identity
+    provider during login. Usage reports you export (PDF, Excel, or CSV) are generated on your device
+    and are shared only when <strong>you</strong> choose to share them.
+  </p>
+
+  <h2>7. Permissions</h2>
+  <ul>
+    <li><strong>VPN (BIND_VPN_SERVICE)</strong> — to create the secure tunnel. This is the App's core function.</li>
+    <li><strong>Notifications</strong> — to show connection status and alerts.</li>
+    <li><strong>Run foreground service / ignore battery optimizations</strong> — to keep the tunnel
+      alive and reconnect reliably while connected.</li>
+    <li><strong>Start on boot</strong> — only if you enable auto‑connect.</li>
+    <li><strong>Biometric</strong> — optional app‑lock to protect the App on your device.</li>
+  </ul>
+
+  <h2>8. Data retention</h2>
+  <p>
+    Connection metadata is kept locally only for the retention window you select in Settings (default
+    and options range from 30 days up to 2 years) and is then automatically purged. Uninstalling the
+    App deletes all locally stored data. Backups of the App's private data are disabled.
+  </p>
+
+  <h2>9. Your choices</h2>
+  <ul>
+    <li>Change or shorten the local data‑retention period in <em>Settings → Data &amp; privacy</em>.</li>
+    <li>Disconnect at any time from the App or the home‑screen widget.</li>
+    <li>Uninstall the App to erase all locally stored data.</li>
+    <li>Contact us (below) to ask about data your employer may hold from reports you have shared with them.</li>
+  </ul>
+
+  <h2>10. Changes to this policy</h2>
+  <p>
+    We may update this policy as the App evolves. Material changes will be reflected here with a new
+    "Last updated" date, and where appropriate communicated through the App or your employer.
+  </p>
+
+  <h2>11. Contact us</h2>
+  <p>
+    Questions about this policy or your data:
+  </p>
+  <ul>
+    <li>Email: <a href="mailto:a.seghayer@prestoeat.com">a.seghayer@prestoeat.com</a></li>
+    <li>Entity: <strong>PRESTOAPP FOR COMPUTER SYSTEMS &amp; COMMUNICATION EQUIPMENT SOFTWARE DESIGN CO.</strong></li>
+    <li>Address: Dubai, UAE</li>
+  </ul>
+
+  <footer class="muted">
+    <p>© 2026 PRESTOAPP FOR COMPUTER SYSTEMS &amp; COMMUNICATION EQUIPMENT SOFTWARE DESIGN CO. Presto VPN is an internal enterprise application.</p>
+  </footer>
+
+  </div>
+  <!-- ══════════════════════════════ ARABIC ══════════════════════════════ -->
+  <div id="lang-ar" class="lang-block" lang="ar" dir="rtl" style="display:none">
+
+  <p>
+    Presto VPN ("التطبيق") هو <strong>عميل VPN مؤسّسي</strong> تُقدّمه
+    <strong>شركة بريستو آب لأنظمة الحاسوب ومعدات الاتصالات وتصميم البرمجيات (PRESTOAPP FOR COMPUTER SYSTEMS &amp; COMMUNICATION EQUIPMENT SOFTWARE DESIGN CO.)</strong>
+    ("بريستو"، "نحن") لمنح الموظفين وصولًا آمنًا إلى أنظمة الشركة عبر نفق مشفّر إلى بوابة FortiGate SSL‑VPN
+    الخاصة بالشركة. توضّح هذه السياسة بدقة ما يفعله التطبيق ولا يفعله ببياناتك. تنطبق هذه السياسة على
+    تطبيق Presto VPN لأندرويد فقط.
+  </p>
+
+  <div class="callout">
+    <strong>باختصار:</strong> لا يقوم Presto VPN بتسجيل أو فحص أو تخزين أو بيع نشاط تصفّحك أو حركة
+    شبكتك. لا يعرض أي إعلانات ولا يحتوي على أي حزم تتبّع أو تحليلات من أطراف ثالثة. البيانات المحدودة
+    التي يحتفظ بها (أوقات الجلسات، حجم البيانات، اسمك/رقمك الوظيفي، وكوكي جلسة VPN المشفّر) تبقى
+    <strong>على جهازك، مشفّرة</strong>، وتُستخدم فقط لتوصيل VPN وإصدار تقارير استخدامك الخاصة.
+  </div>
+
+  <h2>1. لمن هذه السياسة</h2>
+  <p>
+    Presto VPN أداة داخلية مخصّصة لموظفي ومتعاقدي بريستو المصرَّح لهم. لا يستهدف التطبيق الأطفال، ولا
+    يُقصد به أي شخص دون سن 16 عامًا. نحن لا نجمع معلومات من الأطفال عن علم.
+  </p>
+
+  <h2>2. ما لا نفعله</h2>
+  <ul>
+    <li><strong>لا تسجيل لحركة المرور.</strong> لا نُسجّل أو نفحص أو نحتفظ بمحتوى حركة الشبكة المارّة
+      عبر VPN — لا سجلّ تصفّح، لا نطاقات مُزارة، لا سجلّات استعلامات DNS، ولا التقاط حزم بيانات.</li>
+    <li><strong>لا بيع للبيانات.</strong> لا نبيع أو نؤجّر أو نتاجر بمعلوماتك الشخصية أو بيانات
+      استخدامك لأي جهة ولأي غرض.</li>
+    <li><strong>لا إعلانات / لا حزم تتبّع.</strong> لا يحتوي التطبيق على أي شبكات إعلانية ولا مكتبات
+      تحليلات أو تتبّع من أطراف ثالثة. لا يبني أي ملفات تعريف إعلانية.</li>
+    <li><strong>لا جمع في الخلفية للموقع أو جهات الاتصال أو الصور أو معرّفات الجهاز</strong> لأغراض
+      الإعلان أو التنميط.</li>
+  </ul>
+
+  <h2>3. المعلومات التي يتعامل معها التطبيق</h2>
+  <p>كل ما يلي يُخزَّن <strong>محليًا على جهازك</strong> ما لم يُذكر خلاف ذلك.</p>
+  <table>
+    <thead>
+      <tr><th>البيانات</th><th>الغرض</th><th>مكان التخزين</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>كوكي جلسة VPN (<code>SVPNCOOKIE</code> من FortiGate)</td>
+        <td>لإنشاء النفق المشفّر والحفاظ عليه بعد تسجيل دخولك.</td>
+        <td>على الجهاز فقط، مشفّر عبر Android Keystore (AES‑256‑GCM). يُقدَّم فقط لبوابة VPN الخاصة
+          بشركتك. لا يُرسَل أبدًا إلى أي خادم تحليلات لدى بريستو أو أي طرف ثالث.</td>
+      </tr>
+      <tr>
+        <td>بيانات وصفية للاتصال — أوقات بدء/انتهاء الجلسة، مدة الاتصال، عدد مرات إعادة الاتصال،
+          وحجم البيانات المنقولة (تنزيل/رفع)</td>
+        <td>فقط لإصدار <strong>تقارير إنتاجية/استخدام داخلية للموظف</strong> لك ولجهة عملك. هذا حجم
+          ووقت إجمالي فقط — <em>وليس</em> محتوى أو وجهة أي حركة بيانات.</td>
+        <td>على الجهاز، في قاعدة بيانات مشفّرة بـSQLCipher. تُحفَظ للمدة التي تختارها في الإعدادات
+          (من 30 يومًا إلى سنتين) ثم تُحذَف تلقائيًا.</td>
+      </tr>
+      <tr>
+        <td>اسم الموظف والرقم الوظيفي</td>
+        <td>حقول اختيارية تُدخلها بنفسك، تُستخدم فقط لعنونة تقارير الاستخدام التي تُصدّرها.</td>
+        <td>على الجهاز، في تخزين مشفّر داخل التطبيق.</td>
+      </tr>
+      <tr>
+        <td>جلسة تسجيل الدخول عبر Google / SAML (أثناء SSO)</td>
+        <td>لمصادقتك على بوابة VPN عبر تسجيل الدخول الموحّد لمؤسستك.</td>
+        <td>تُدار داخل WebView النظام ومزوّد الهوية (Google). لا نستلم أو نخزّن كلمة مرورك. يُحفَظ
+          فقط كوكي جلسة VPN الناتج، كما هو موضَّح أعلاه.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. كيف يُؤمَّن اتصالك</h2>
+  <ul>
+    <li>تمرّ كل حركة VPN عبر <strong>TLS</strong> بين التطبيق وبوابة FortiGate الخاصة بشركتك، مع تثبيت
+      شهادة الخادم لمنع أي اعتراض.</li>
+    <li>تُخزَّن بيانات الاعتماد وكوكي الجلسة عبر <strong>Android Keystore</strong> المدعوم بالعتاد؛
+      وقاعدة بيانات التقارير المحلية مشفّرة أثناء التخزين بـSQLCipher.</li>
+    <li>لا يُعطّل التطبيق أو يُضعف أو يتجاوز أي إجراء أمني آخر على جهازك.</li>
+  </ul>
+
+  <h2>5. استخدام VpnService في أندرويد (سياسة VPN في Google Play)</h2>
+  <p>
+    يستخدم Presto VPN واجهة <code>VpnService</code> في أندرويد كـ<strong>وظيفة أساسية</strong>: لإنشاء
+    نفق مشفّر على مستوى الجهاز إلى بوابة الشركة. تماشيًا مع سياسة VPN في Google Play:
+  </p>
+  <ul>
+    <li>يُستخدَم VPN فقط لتأمين اتصال المستخدم الخاص بموارد الشركة.</li>
+    <li>لا نستخدم VPN لجمع بيانات شخصية أو حساسة دون إفصاح، أو لإعادة توجيه أو التلاعب بحركة البيانات
+      لأغراض إعلانية، أو لأي غرض لا علاقة له بـVPN.</li>
+    <li>يُنشَأ النفق فقط عند ضغطك زر الاتصال (أو تفعيل الاتصال التلقائي)، ويُفكَّك بالكامل عند قطع
+      الاتصال.</li>
+  </ul>
+
+  <h2>6. مشاركة البيانات</h2>
+  <p>
+    لا نُشارك معلوماتك مع أي طرف ثالث. الوجهات الشبكية الوحيدة التي يتصل بها التطبيق هي (أ) بوابة VPN
+    الخاصة بشركتك و(ب) مزوّد الهوية لتسجيل الدخول الموحّد لمؤسستك أثناء الدخول. تقارير الاستخدام التي
+    تُصدّرها (PDF أو Excel أو CSV) تُنشأ على جهازك ولا تُشارَك إلا عندما <strong>تختار أنت</strong>
+    مشاركتها.
+  </p>
+
+  <h2>7. الأذونات</h2>
+  <ul>
+    <li><strong>VPN (BIND_VPN_SERVICE)</strong> — لإنشاء النفق الآمن. هذه هي الوظيفة الأساسية للتطبيق.</li>
+    <li><strong>الإشعارات</strong> — لعرض حالة الاتصال والتنبيهات.</li>
+    <li><strong>تشغيل خدمة أمامية / استثناء تحسين البطارية</strong> — لإبقاء النفق نشطًا وإعادة الاتصال
+      بموثوقية أثناء اتصالك.</li>
+    <li><strong>البدء عند الإقلاع</strong> — فقط إذا فعّلت الاتصال التلقائي.</li>
+    <li><strong>البصمة</strong> — قفل تطبيق اختياري لحماية التطبيق على جهازك.</li>
+  </ul>
+
+  <h2>8. الاحتفاظ بالبيانات</h2>
+  <p>
+    تُحفَظ البيانات الوصفية للاتصال محليًا فقط للمدة التي تختارها في الإعدادات (تتراوح الخيارات من 30
+    يومًا إلى سنتين) ثم تُمسَح تلقائيًا. حذف تثبيت التطبيق يحذف كل البيانات المخزَّنة محليًا. النسخ
+    الاحتياطي لبيانات التطبيق الخاصة مُعطَّل.
+  </p>
+
+  <h2>9. خياراتك</h2>
+  <ul>
+    <li>غيّر أو قصّر مدة الاحتفاظ المحلية بالبيانات من <em>الإعدادات ← البيانات والخصوصية</em>.</li>
+    <li>اقطع الاتصال في أي وقت من التطبيق أو من أداة الشاشة الرئيسية (widget).</li>
+    <li>احذف تثبيت التطبيق لمسح كل البيانات المخزَّنة محليًا.</li>
+    <li>تواصل معنا (أدناه) للاستفسار عن أي بيانات قد تحتفظ بها جهة عملك من تقارير شاركتها معها.</li>
+  </ul>
+
+  <h2>10. التغييرات على هذه السياسة</h2>
+  <p>
+    قد نُحدّث هذه السياسة مع تطوّر التطبيق. ستنعكس أي تغييرات جوهرية هنا بتاريخ "آخر تحديث" جديد،
+    وستُبلَّغ عند الاقتضاء عبر التطبيق أو جهة عملك.
+  </p>
+
+  <h2>11. تواصل معنا</h2>
+  <p>
+    للاستفسارات حول هذه السياسة أو بياناتك:
+  </p>
+  <ul>
+    <li>البريد الإلكتروني: <a href="mailto:a.seghayer@prestoeat.com">a.seghayer@prestoeat.com</a></li>
+    <li>الجهة: <strong>شركة بريستو آب لأنظمة الحاسوب ومعدات الاتصالات وتصميم البرمجيات</strong></li>
+    <li>العنوان: دبي، الإمارات العربية المتحدة</li>
+  </ul>
+
+  <footer class="muted">
+    <p>© 2026 شركة بريستو آب لأنظمة الحاسوب ومعدات الاتصالات وتصميم البرمجيات. Presto VPN تطبيق مؤسّسي داخلي.</p>
+  </footer>
+
+  </div>
+</main>
+<script>
+  function setLang(lang) {
+    var isAr = lang === 'ar';
+    document.getElementById('lang-en').style.display = isAr ? 'none' : '';
+    document.getElementById('lang-ar').style.display = isAr ? '' : 'none';
+    document.getElementById('btn-en').classList.toggle('active', !isAr);
+    document.getElementById('btn-ar').classList.toggle('active', isAr);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    try { localStorage.setItem('presto_privacy_lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('presto_privacy_lang'); } catch (e) {}
+    var browserAr = (navigator.language || '').toLowerCase().indexOf('ar') === 0;
+    setLang(saved || (browserAr ? 'ar' : 'en'));
+  })();
+</script>
+</body>
+</html>
